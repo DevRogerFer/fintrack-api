@@ -17,7 +17,7 @@ export class CreateUserUseCase {
         };
         // chamar o repositório para salvar o usuário no banco de dados
         const postgresCreateUserRepository = new PostgresCreateUserRepository();
-        const createUser = await postgresCreateUserRepository.execute(user);
-        return createUser;
+        const createdUser = await postgresCreateUserRepository.execute(user);
+        return createdUser;
     }
 }
