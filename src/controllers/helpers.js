@@ -16,9 +16,13 @@ export const created = (body) => {
 };
 
 // Função para retornar erro de servidor com status code 500
-export const serverError = () => {
-    return {
-        statusCode: 500,
-        body: { message: 'Internal server error!' },
-    };
-};
+export const serverError = () => ({
+    statusCode: 500,
+    body: { message: 'Internal server error!' },
+});
+
+// Função para restornar mensagem de sucesso com status code 200
+export const success = (body) => ({
+    statusCode: 200,
+    body,
+});
